@@ -1,2 +1,7 @@
-# task 2 2025
- Web App
+# Task 2 2025
+ Web Apps
+## Identifying and Defining
+
+### Divergent Thinking
+
+
